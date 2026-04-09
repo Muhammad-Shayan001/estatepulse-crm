@@ -1,0 +1,6 @@
+{
+  "name": "EstatePulse CRM",
+  "description": "Real Estate Agent CRM featuring Kanban lead pipeline (New, Contacted, Touring, Closed), status table, client detail slide-over with activity logging, property matching, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
